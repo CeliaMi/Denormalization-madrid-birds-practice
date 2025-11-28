@@ -7,7 +7,7 @@ Primeros comandos
 
 ## PRÁCTICA 1
 
-<img src="./assests/banner-ornitologia.png">
+<img src="./assets/banner-ornitologia.png">
 En esta actividad, volaremos a los cielos de Madrid, trabajaremos con una pequeña base de datos llamada "madrid-birds", que contiene información sobre avistamientos de aves en los parques de la ciudad de Madrid.
 
 El objetivo principal es aplicar comandos SQL para transformar esta base de datos en un DATASET y también poder consultar y analizar brevemente los datos.
