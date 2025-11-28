@@ -54,12 +54,12 @@ def get_data_list_from_join():
             
             # --- 3. EXPORTAR A CSV (Paso Nuevo) ---
         df.to_csv(
-                "output/madrid_bird_sightings.csv", # ruta y Nombre del archivo de salida
+                "data/madrid_bird_sightings.csv", # ruta y Nombre del archivo de salida
                 index=False, # Evita escribir el índice del DataFrame en el archivo
                 encoding='utf-8' # Asegura que caracteres especiales (como acentos) se guarden bien
         )
 
-        print(f"✅ DataFrame successfully created and saved to: {'output/madrid_bird_sightings.csv'}")
+        print(f"✅ DataFrame successfully created and saved to: {'data/madrid_bird_sightings.csv'}")
 
         return df
         
